@@ -1,0 +1,8 @@
+name = "ethics-bench"
+defaultTargets = ["EthicsBench"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "EthicsBench"
